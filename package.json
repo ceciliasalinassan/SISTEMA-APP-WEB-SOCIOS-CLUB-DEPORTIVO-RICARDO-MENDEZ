@@ -1,0 +1,6 @@
+
+{
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html dist/index.html && cp logo_real.png dist/logo_real.png"
+  }
+}
